@@ -22,7 +22,7 @@ We provide information on various PS3 exploits, including:
 - **PS3Xploit** (for HAN-enabled consoles)
 - **Other Homebrew Methods**
 
-## Installation-Guides
+## Installation Guides
 Step-by-step guides for installing:
 - **PS3HEN**
 - **Custom Firmware (CFW)**
