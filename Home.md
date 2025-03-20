@@ -12,36 +12,36 @@ This wiki serves as the main hub for all information related to PS3HACKS, includ
 - [Frequently Asked Questions (FAQ)](#Frequently-Asked-Questions-FAQ)
 - [Community & Support](#Community-Support)
 
-## #Getting-Started
+## Getting Started
 New to PS3 modding? Check out our [Getting Started Guide](#Getting-Started) to learn about different hacking methods and what you need to begin.
 
-## #Supported-Exploits
+## Supported-Exploits
 We provide information on various PS3 exploits, including:
 - **PS3HEN** (for non-CFW compatible models)
 - **CFW (Custom Firmware)** (for hackable models)
 - **PS3Xploit** (for HAN-enabled consoles)
 - **Other Homebrew Methods**
 
-## #Installation-Guides
+## Installation-Guides
 Step-by-step guides for installing:
 - **PS3HEN**
 - **Custom Firmware (CFW)**
 - **Multiman & WebMAN**
 - **Emulators & Homebrew Apps**
 
-## #Downloads
+## Downloads
 Find all required files for PS3 modding in our [Downloads Section](#Downloads), including:
 - PS3HEN & CFW files
 - Homebrew Apps
 - Firmware Updaters
 
-## #Troubleshooting
+## Troubleshooting
 Having issues? Check our [Troubleshooting Section](#Troubleshooting) for fixes to common problems like black screens, crashes, and installation errors.
 
-## #Frequently-Asked-Questions-FAQ
+## Frequently Asked Questions
 Got questions? Our [FAQ Section](#Frequently-Asked-Questions-FAQ) covers the most common ones related to PS3 hacking.
 
-## #Community-Support
+## Community Support
 Need help? Join the conversation:
 - [GitHub Issues](#GitHub-Issues)
 - [Discord Server](#Discord-Server)
